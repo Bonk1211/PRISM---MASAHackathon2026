@@ -27,7 +27,7 @@ Headline number USD 135 m / +11.25 pp computed from three constants pinned in no
 
 ---
 
-## What makes this submission win
+## Key contributions
 
 1. **A consulting engagement, not a notebook dump.** The PWA reframes the whole submission as a six-phase Hannover Re engagement (Scoping → Risk Taxonomy → Indicator Mapping → Data Pipeline → Modelling → Strategy). The 14 chart-driven analytical screens still ship — demoted under `/appendix/*` so a judge can drill into any number — but the primary path is the engagement workflow.
 2. **A live LLM consultant on Phase 1 scoping.** Backed by **ILMU** (YTL AI Labs Malaysia LLM, OpenAI-compatible API). A senior climate-risk consultant persona conducts a multi-turn interview that pins down five axes (line of business, geography, time horizon, frameworks, disclosures), persists transcript and pinned axes to Supabase per anonymous user session, and gates progression to Phase 2 on completeness.
@@ -593,3 +593,4 @@ We thank the Malaysian Actuarial Student Association for organising MASA Hackath
 ---
 
 *Submission portal: <https://masahackathon2026.vercel.app> · Submission window: 24 Apr – 7 May 2026, 23:59 GMT+8.*
+
